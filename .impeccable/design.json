@@ -1,0 +1,373 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-23T18:01:30+00:00",
+  "title": "ГБО точка",
+  "extensions": {
+    "colorMeta": {
+      "accent": {
+        "displayName": "Сигнальный оранжевый",
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15% 0.054 42)",
+          "oklch(26% 0.094 42)",
+          "oklch(38% 0.137 42)",
+          "oklch(49% 0.176 42)",
+          "oklch(61% 0.180 42)",
+          "oklch(72% 0.144 42)",
+          "oklch(84% 0.082 42)",
+          "oklch(95% 0.026 42)"
+        ]
+      },
+      "accent-hover": {
+        "displayName": "Оранжевый при наведении",
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15% 0.048 45)",
+          "oklch(26% 0.084 45)",
+          "oklch(38% 0.123 45)",
+          "oklch(49% 0.158 45)",
+          "oklch(61% 0.162 45)",
+          "oklch(72% 0.129 45)",
+          "oklch(84% 0.074 45)",
+          "oklch(95% 0.023 45)"
+        ]
+      },
+      "on-accent": {
+        "displayName": "Текст на оранжевом",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.003 67)",
+          "oklch(26% 0.005 67)",
+          "oklch(38% 0.008 67)",
+          "oklch(49% 0.010 67)",
+          "oklch(61% 0.011 67)",
+          "oklch(72% 0.008 67)",
+          "oklch(84% 0.005 67)",
+          "oklch(95% 0.002 67)"
+        ]
+      },
+      "highlight-dark": {
+        "displayName": "Акцентный текст · тёмная тема",
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15% 0.054 43)",
+          "oklch(26% 0.093 43)",
+          "oklch(38% 0.136 43)",
+          "oklch(49% 0.176 43)",
+          "oklch(61% 0.179 43)",
+          "oklch(72% 0.143 43)",
+          "oklch(84% 0.082 43)",
+          "oklch(95% 0.026 43)"
+        ]
+      },
+      "highlight-light": {
+        "displayName": "Акцентный текст · светлая тема",
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15% 0.051 39)",
+          "oklch(26% 0.088 39)",
+          "oklch(38% 0.129 39)",
+          "oklch(49% 0.167 39)",
+          "oklch(61% 0.170 39)",
+          "oklch(72% 0.136 39)",
+          "oklch(84% 0.078 39)",
+          "oklch(95% 0.024 39)"
+        ]
+      },
+      "canvas-dark": {
+        "displayName": "Фон страницы · тёмная тема",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.001 264)",
+          "oklch(26% 0.002 264)",
+          "oklch(38% 0.003 264)",
+          "oklch(49% 0.004 264)",
+          "oklch(61% 0.004 264)",
+          "oklch(72% 0.004 264)",
+          "oklch(84% 0.002 264)",
+          "oklch(95% 0.001 264)"
+        ]
+      },
+      "canvas-light": {
+        "displayName": "Фон страницы · светлая тема",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(26% 0.000 0)",
+          "oklch(38% 0.000 0)",
+          "oklch(49% 0.000 0)",
+          "oklch(61% 0.000 0)",
+          "oklch(72% 0.000 0)",
+          "oklch(84% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "surface-dark": {
+        "displayName": "Фон раздела · тёмная тема",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.002 258)",
+          "oklch(26% 0.003 258)",
+          "oklch(38% 0.005 258)",
+          "oklch(49% 0.006 258)",
+          "oklch(61% 0.007 258)",
+          "oklch(72% 0.005 258)",
+          "oklch(84% 0.003 258)",
+          "oklch(95% 0.001 258)"
+        ]
+      },
+      "surface-light": {
+        "displayName": "Фон раздела · светлая тема",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.001 271)",
+          "oklch(26% 0.002 271)",
+          "oklch(38% 0.003 271)",
+          "oklch(49% 0.004 271)",
+          "oklch(61% 0.004 271)",
+          "oklch(72% 0.003 271)",
+          "oklch(84% 0.002 271)",
+          "oklch(95% 0.001 271)"
+        ]
+      },
+      "ink-dark": {
+        "displayName": "Основной текст · тёмная тема",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.001 265)",
+          "oklch(26% 0.001 265)",
+          "oklch(38% 0.002 265)",
+          "oklch(49% 0.003 265)",
+          "oklch(61% 0.003 265)",
+          "oklch(72% 0.002 265)",
+          "oklch(84% 0.001 265)",
+          "oklch(95% 0.000 265)"
+        ]
+      },
+      "ink-light": {
+        "displayName": "Основной текст · светлая тема",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.002 271)",
+          "oklch(26% 0.003 271)",
+          "oklch(38% 0.005 271)",
+          "oklch(49% 0.006 271)",
+          "oklch(61% 0.006 271)",
+          "oklch(72% 0.005 271)",
+          "oklch(84% 0.003 271)",
+          "oklch(95% 0.001 271)"
+        ]
+      },
+      "muted-dark": {
+        "displayName": "Пояснения · тёмная тема",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.003 265)",
+          "oklch(26% 0.005 265)",
+          "oklch(38% 0.007 265)",
+          "oklch(49% 0.009 265)",
+          "oklch(61% 0.009 265)",
+          "oklch(72% 0.007 265)",
+          "oklch(84% 0.004 265)",
+          "oklch(95% 0.001 265)"
+        ]
+      },
+      "muted-light": {
+        "displayName": "Пояснения · светлая тема",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.003 258)",
+          "oklch(26% 0.006 258)",
+          "oklch(38% 0.008 258)",
+          "oklch(49% 0.011 258)",
+          "oklch(61% 0.011 258)",
+          "oklch(72% 0.009 258)",
+          "oklch(84% 0.005 258)",
+          "oklch(95% 0.002 258)"
+        ]
+      },
+      "line-dark": {
+        "displayName": "Разделитель · тёмная тема",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.000 0 / 0.188)",
+          "oklch(26% 0.000 0 / 0.188)",
+          "oklch(38% 0.000 0 / 0.188)",
+          "oklch(49% 0.000 0 / 0.188)",
+          "oklch(61% 0.000 0 / 0.188)",
+          "oklch(72% 0.000 0 / 0.188)",
+          "oklch(84% 0.000 0 / 0.188)",
+          "oklch(95% 0.000 0 / 0.188)"
+        ]
+      },
+      "line-light": {
+        "displayName": "Разделитель · светлая тема",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.002 248 / 0.188)",
+          "oklch(26% 0.004 248 / 0.188)",
+          "oklch(38% 0.006 248 / 0.188)",
+          "oklch(49% 0.007 248 / 0.188)",
+          "oklch(61% 0.008 248 / 0.188)",
+          "oklch(72% 0.006 248 / 0.188)",
+          "oklch(84% 0.003 248 / 0.188)",
+          "oklch(95% 0.001 248 / 0.188)"
+        ]
+      },
+      "outline-dark": {
+        "displayName": "Контур · тёмная тема",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.000 0 / 0.376)",
+          "oklch(26% 0.000 0 / 0.376)",
+          "oklch(38% 0.000 0 / 0.376)",
+          "oklch(49% 0.000 0 / 0.376)",
+          "oklch(61% 0.000 0 / 0.376)",
+          "oklch(72% 0.000 0 / 0.376)",
+          "oklch(84% 0.000 0 / 0.376)",
+          "oklch(95% 0.000 0 / 0.376)"
+        ]
+      },
+      "outline-light": {
+        "displayName": "Контур · светлая тема",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.002 248 / 0.396)",
+          "oklch(26% 0.004 248 / 0.396)",
+          "oklch(38% 0.006 248 / 0.396)",
+          "oklch(49% 0.007 248 / 0.396)",
+          "oklch(61% 0.008 248 / 0.396)",
+          "oklch(72% 0.006 248 / 0.396)",
+          "oklch(84% 0.003 248 / 0.396)",
+          "oklch(95% 0.001 248 / 0.396)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Заголовок на первом экране"
+      },
+      "headline": {
+        "displayName": "Заголовок раздела"
+      },
+      "title": {
+        "displayName": "Название услуги"
+      },
+      "body": {
+        "displayName": "Основной текст"
+      },
+      "label": {
+        "displayName": "Подпись кнопки"
+      }
+    },
+    "motion": [
+      {
+        "name": "scene",
+        "value": "750ms cubic-bezier(.22,.75,.22,1)",
+        "purpose": "Смена ракурса"
+      },
+      {
+        "name": "theme",
+        "value": "480ms cubic-bezier(.2,.75,.3,1)",
+        "purpose": "Смена темы"
+      },
+      {
+        "name": "button",
+        "value": "200ms",
+        "purpose": "Состояния кнопок"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "1150px"
+      },
+      {
+        "name": "menu",
+        "value": "1020px"
+      },
+      {
+        "name": "column",
+        "value": "760px"
+      },
+      {
+        "name": "phone",
+        "value": "545px"
+      },
+      {
+        "name": "small",
+        "value": "374px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Позвонить мастеру",
+      "kind": "button",
+      "description": "Основное действие",
+      "refersTo": "button-primary",
+      "html": "<button class=\"ds-button-primary\" type=\"button\" aria-label=\"Позвонить мастеру\"><svg class=\"ds-icon\" aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M7.8 3.1a2 2 0 0 0-2.2-1L3.1 3A2 2 0 0 0 2 5.2 20.1 20.1 0 0 0 18.8 22a2 2 0 0 0 2.2-1.1l.9-2.5a2 2 0 0 0-1-2.2l-4.1-1.9a1.8 1.8 0 0 0-2.1.5l-1.3 1.5a16.8 16.8 0 0 1-5.7-5.7l1.5-1.3a1.8 1.8 0 0 0 .5-2.1Z\"/></svg>Позвонить мастеру</button>",
+      "css": ".ds-button-primary{font-family:Golos,sans-serif;cursor:pointer;background:transparent;color:var(--ink, #f7f8fa);padding:0;display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;\n    border-radius: 100px; border: 1px solid var(--outline, #ffffff60);\n    transition: background .2s, color .2s, border-color .2s, transform .2s;padding: .8rem 1.45rem; min-height: 54px; gap: .65rem; font-size: .96rem; font-weight: 600; line-height: 1.25; text-align: center;background: var(--accent, #ff671c); color: #120e0a; border-color: transparent;}.ds-icon{width: 20px; height: 20px; flex: none; stroke: currentColor; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;}@media(hover:hover){.ds-button-primary:hover{background:#ff884e;}}@media(prefers-reduced-motion:no-preference){.ds-button-primary:active{transform:scale(.96)}}.ds-button-primary:focus-visible{outline: 3px solid var(--highlight, #ff793c); outline-offset: 4px;}@media(prefers-reduced-motion:reduce){.ds-button-primary{transition:none}}"
+    },
+    {
+      "name": "Рассчитать экономию",
+      "kind": "button",
+      "description": "Переход к расчёту",
+      "refersTo": "button-outline",
+      "html": "<button class=\"ds-button-outline\" type=\"button\" aria-label=\"Рассчитать экономию\"><svg class=\"ds-icon\" aria-hidden=\"true\" viewBox=\"0 0 24 24\"><rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"3\"/><path d=\"M8 7h8m-8 5h.2m3.7 0h.2m3.7 0h.2m-8 5h.2m3.7 0h.2m3.7 0h.2\"/></svg>Рассчитать экономию</button>",
+      "css": ".ds-button-outline{font-family:Golos,sans-serif;cursor:pointer;background:transparent;color:var(--ink, #f7f8fa);padding:0;display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;\n    border-radius: 100px; border: 1px solid var(--outline, #ffffff60);\n    transition: background .2s, color .2s, border-color .2s, transform .2s;padding: .8rem 1.45rem; min-height: 54px; gap: .65rem; font-size: .96rem; font-weight: 600; line-height: 1.25; text-align: center;}.ds-icon{width: 20px; height: 20px; flex: none; stroke: currentColor; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;}@media(hover:hover){.ds-button-outline:hover{background:var(--ink, #f7f8fa);border-color:var(--ink, #f7f8fa);color:var(--canvas, #111214)}}@media(prefers-reduced-motion:no-preference){.ds-button-outline:active{transform:scale(.96)}}.ds-button-outline:focus-visible{outline: 3px solid var(--highlight, #ff793c); outline-offset: 4px;}@media(prefers-reduced-motion:reduce){.ds-button-outline{transition:none}}"
+    },
+    {
+      "name": "Следующий ракурс",
+      "kind": "button",
+      "description": "Переключение сцены",
+      "refersTo": "button-round",
+      "html": "<button class=\"ds-button-round\" type=\"button\" aria-label=\"Следующий ракурс\"><svg class=\"ds-icon\" aria-hidden=\"true\" viewBox=\"0 0 24 24\"><path d=\"M3 12h18m-7-7 7 7-7 7\"/></svg></button>",
+      "css": ".ds-button-round{font-family:Golos,sans-serif;cursor:pointer;background:transparent;color:var(--ink, #f7f8fa);padding:0;display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;\n    border-radius: 100px; border: 1px solid var(--outline, #ffffff60);\n    transition: background .2s, color .2s, border-color .2s, transform .2s;width: 52px; height: 52px;}.ds-icon{width: 20px; height: 20px; flex: none; stroke: currentColor; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;width: 23px; height: 23px; stroke-width: 1.5;}@media(hover:hover){.ds-button-round:hover{background:var(--ink, #f7f8fa);border-color:var(--ink, #f7f8fa);color:var(--canvas, #111214)}}@media(prefers-reduced-motion:no-preference){.ds-button-round:active{transform:scale(.96)}}.ds-button-round:focus-visible{outline: 3px solid var(--highlight, #ff793c); outline-offset: 4px;}@media(prefers-reduced-motion:reduce){.ds-button-round{transition:none}}"
+    },
+    {
+      "name": "Услуги и цены",
+      "kind": "nav",
+      "description": "Ссылка в шапке",
+      "refersTo": "navigation-link",
+      "html": "<nav><a class=\"ds-navigation-link\" href=\"#services\">Услуги и цены</a></nav>",
+      "css": ".ds-navigation-link{display:inline-block;font:500 clamp(.88rem,1vw,1.08rem)/1.5 Golos,sans-serif;padding:10px 0;color:var(--ink, #f7f8fa);text-decoration:none;transition:color .2s}.ds-navigation-link:hover{color:var(--highlight, #ff793c)}.ds-navigation-link:focus-visible{outline: 3px solid var(--highlight, #ff793c); outline-offset: 4px;}@media(prefers-reduced-motion:reduce){.ds-navigation-link{transition:none}}"
+    },
+    {
+      "name": "Пробег в месяц",
+      "kind": "input",
+      "description": "Регулировка пробега",
+      "refersTo": "range",
+      "html": "<input class=\"ds-range\" aria-label=\"Пробег в месяц\" type=\"range\" min=\"1000\" max=\"12000\" step=\"500\" value=\"3500\">",
+      "css": ".ds-range{cursor:pointer;display: block; appearance: none; width: 100%; height: 48px; margin: 6px 0 0;\n    background: linear-gradient(to right,var(--accent, #ff671c) var(--progress,22.727%),var(--outline, #ffffff60) var(--progress,22.727%)) center / 100% 4px no-repeat;}.ds-range::-webkit-slider-thumb{appearance: none; width: 23px; height: 23px; background: var(--accent, #ff671c); border: 4px solid var(--surface, #1b1d20); border-radius: 50%; outline: 1px solid var(--highlight, #ff793c);}.ds-range::-moz-range-thumb{width: 15px; height: 15px; background: var(--accent, #ff671c); border: 4px solid var(--surface, #1b1d20); border-radius: 50%; outline: 1px solid var(--highlight, #ff793c);}.ds-range:focus-visible{outline: 3px solid var(--highlight, #ff793c); outline-offset: 4px;}@media(prefers-reduced-motion:reduce){.ds-range{transition:none}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Предметная съёмка в студии",
+    "overview": "Крупный силуэт баллона перекрывает часть фирменной надписи. Мягкий свет подчёркивает фактуру покрытия и оранжевую полосу.\n\nWebGL 2 в реальном времени отрисовывает одну модель в четырёх ракурсах с непрерывным движением камеры. В каталоге и галерее посетитель видит фотографии работ сервиса.",
+    "keyCharacteristics": [
+      "Сигнальный оранжевый на нейтральном фоне",
+      "Плотные заголовки и свободные поля",
+      "Прямоугольные фотографии и круглые кнопки управления"
+    ],
+    "rules": [
+      {
+        "name": "Один акцент в обеих темах",
+        "body": "Сигнальный оранжевый выделяет звонок, знак, шкалы и активную вкладку. Для ссылок, суммы экономии и фокуса используйте более тёмный оттенок на светлом фоне и более светлый на графитовом.",
+        "section": "colors"
+      },
+      {
+        "name": "Ровные колонки цифр",
+        "body": "В калькуляторе и счётчике ракурсов используйте табличные цифры.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Сохраняйте доступ к звонку и расчёту при любом ракурсе.",
+      "Отключайте анимацию переходов при запросе на уменьшение движения."
+    ],
+    "donts": [
+      "Для галереи используйте фотографии реальных работ сервиса."
+    ]
+  }
+}
